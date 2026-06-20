@@ -1,0 +1,27 @@
+{
+  "project": "retropick-tiktok-pilot",
+  "study_period": {
+    "start": "",
+    "end": ""
+  },
+  "run": {
+    "platform": "tiktok",
+    "limit_mode": "custom",
+    "custom_limit": "30",
+    "download_media": false,
+    "take_screenshots": false,
+    "export_after": true
+  },
+  "storage": {
+    "data_dir": ""
+  },
+  "accounts": [
+    {
+      "account_name": "Example TikTok creator",
+      "category": "crypto_web3",
+      "instagram": "",
+      "tiktok": "example_handle"
+    }
+  ]
+}
+

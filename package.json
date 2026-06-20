@@ -1,0 +1,28 @@
+{
+  "name": "scraping-data-email",
+  "version": "1.0.0",
+  "description": "Local-first TikTok discovery pilot for Retropick.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RetroPick/scraping-data-email.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/RetroPick/scraping-data-email/issues"
+  },
+  "homepage": "https://github.com/RetroPick/scraping-data-email#readme",
+  "dependencies": {
+    "pg": "^8.21.0"
+  }
+}

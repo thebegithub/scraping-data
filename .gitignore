@@ -1,0 +1,22 @@
+vendor/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.env
+.env.*
+!.env.example
+*.log
+
+venv/
+.venv/
+node_modules/
+target/
+
+# Data and outputs
+outputs/
+processed_leads/
+raw_leads/
+*.csv
+!tests/fixtures/*.csv
